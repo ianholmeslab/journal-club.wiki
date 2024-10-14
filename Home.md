@@ -10,8 +10,5 @@
 | 11/21 | Fradkin et al (2024) [Orthrus: Towards Evolutionary and Functional RNA Foundation Models](https://www.biorxiv.org/content/10.1101/2024.10.10.617658v1) |  |
 | 11/28 | Thanksgiving |  |
 | 12/5 | Novakovsky et al (2024) [ExplaiNN: interpretable and transparent neural networks for genomics](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-023-02985-y) |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
 
 # Future papers
