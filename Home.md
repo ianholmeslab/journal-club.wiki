@@ -2,8 +2,8 @@
 
 | Date | Paper | Presenter(s) |
 | :---- | :---- | :---- |
-| 10/17 | Gabriel et al (2024) [Tiberius: End-to-End Deep Learning with an HMM for Gene Prediction](https://www.biorxiv.org/content/10.1101/2024.07.21.604459v1) | @cmdcolin, @parshawn |
-| 10/24 | Linder et al (2023) [Predicting RNA-seq coverage from DNA sequence as a unifying model of gene regulation](https://www.biorxiv.org/content/10.1101/2023.08.30.555582v1) *(Ian is traveling this week; Annabel to lead?)* | @AnnabelLarge |
+| 10/17 | Gabriel et al (2024) [Tiberius: End-to-End Deep Learning with an HMM for Gene Prediction](https://www.biorxiv.org/content/10.1101/2024.07.21.604459v1) | Colin, Parshawn |
+| 10/24 | Linder et al (2023) [Predicting RNA-seq coverage from DNA sequence as a unifying model of gene regulation](https://www.biorxiv.org/content/10.1101/2023.08.30.555582v1) *(Ian is traveling this week; Annabel to lead?)* | Annabel |
 | 10/31 | Retel et al (2024) [A fast machine learning dataloader for epigenetic tracks from BigWig files](https://pubmed.ncbi.nlm.nih.gov/38175786/) |  |
 | 11/7 | Saberi et al (2024) [A long-context RNA foundation model for predicting transcriptome architecture](https://www.biorxiv.org/content/10.1101/2024.08.26.609813v1) |  |
 | 11/14 |  |  |
